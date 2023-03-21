@@ -38,8 +38,8 @@ You have two options:
    1. Open a terminal/command prompt and move to a directory where you want to store configurations for this course (__not the code__): `cd the/directory/path`
    3. Create a new virtual environment: `python3 -m venv env_python_polimi_2023`
    4. Then activate it:
-      -	Linux/Mac: `source env_pdai_2023/bin/activate`
-      -	Windows: `env_pdai_2023\Scripts\activate`
+      -	Linux/Mac: `source env_python_polimi_2023/bin/activate`
+      -	Windows: `env_python_polimi_2023\Scripts\activate`
    5. Install ipykernel: `python3 -m pip install ipykernel`
    6. Install a new kernel `python3 -m ipykernel install --user --name=env_python_polimi_2023`
    7. Deactivate the virtual environment:
@@ -67,7 +67,7 @@ At this point, you can start jupyter-lab in __any directory of your choice__, cr
 2. Launch jupyter typing `jupyter-lab`
 3. A web browser should open showing something like
 ![A screenshot of jupyter](https://github.com/EMbeDS-education/StatsAndComputing20212022/raw/main/PDA/jupyterlab.png)
-4. Click on the Python logo with name env_pdai_2023 (or on the one named Python 3)
+4. Click on the Python logo with name env_python_polimi_2023 (or on the one named Python 3)
 5. Next to '[ ]:' type `print('Hello, world!')`
 ![Hello, world!](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/HelloWorldBefore.png)
 6. Click on the Run icon (the gray triangle above the editor). You should get:
