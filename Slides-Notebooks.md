@@ -1,7 +1,6 @@
-To download a jupyter notebook, right-click on the link, and select 'Save link as'
-- Jupyter notebooks will be used as 'slides'
-
-To open a jupyter notebook on Colab, just click on the corresponding link
+Jupyter notebooks will be used as 'slides'
+- To download a jupyter notebook, right-click on the link, and select 'Save link as'
+- To open a jupyter notebook on Colab, just click on the corresponding link
 
 ---
 
