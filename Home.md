@@ -8,7 +8,7 @@ This repository collects material for the one-day __Python training__ for the co
 
 **Duration**: March 27, 2023, from 9:30 to 16:30.
 
-We are going to spend 6 hours on:
+**Topics**: We are going to spend 6 hours on:
 - Web-based Python editors: JupyterLab, Google Colab
 - Python Libraries for Data Manipulation: Numpy, Pandas
 - Python Libraries for Data Visualization: Matplotlib, Seaborn
@@ -18,7 +18,7 @@ We are going to spend 6 hours on:
 
 **Prerequisites**: No prerequisites.
 
-**Materials**
+**Materials**:
 The course makes extensive use of online repositories and game-based e-learning platforms to
 - [GitHub Wiki](https://github.com/EMbeDS-education/Python-for-Financial-risk-and-sustainability-rating/wiki): collect and distribute slides, coding examples, datasets, and further course material
 - [Colab](https://colab.research.google.com/): distribute and automatically provide feedback for coding assignments
